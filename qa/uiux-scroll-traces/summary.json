@@ -1,0 +1,98 @@
+{
+  "nareva-desktop": {
+    "url": "http://127.0.0.1:4178/",
+    "engine": "Lenis",
+    "wheel": {
+      "totalPx": 559,
+      "frameChanges": 59,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 617,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "trackpadLike": {
+      "totalPx": 524,
+      "frameChanges": 78,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 933,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "anchor": {
+      "totalPx": 2874,
+      "frameChanges": 57,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 583,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "mainThread": {
+      "Layout": {
+        "count": 11,
+        "ms": 1.9
+      },
+      "UpdateLayoutTree": {
+        "count": 191,
+        "ms": 22.82
+      },
+      "Paint": {
+        "count": 68,
+        "ms": 43.17
+      },
+      "PrePaint": {
+        "count": 522,
+        "ms": 35.85
+      },
+      "Commit": {
+        "count": 294,
+        "ms": 60.14
+      }
+    },
+    "frames": {
+      "BeginFrame": 294,
+      "DrawFrame": 218,
+      "DroppedFrame": 1
+    },
+    "layerActivations": 651,
+    "layoutsWithJavaScriptStack": 0,
+    "longTaskMs": []
+  },
+  "nareva-touch": {
+    "url": "http://127.0.0.1:4178/",
+    "engine": "native",
+    "touch": {
+      "totalPx": 405,
+      "frameChanges": 14,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 733,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "mainThread": {
+      "Layout": {
+        "count": 6,
+        "ms": 1.51
+      },
+      "UpdateLayoutTree": {
+        "count": 91,
+        "ms": 10.99
+      },
+      "Paint": {
+        "count": 49,
+        "ms": 21.51
+      },
+      "PrePaint": {
+        "count": 119,
+        "ms": 9.85
+      },
+      "Commit": {
+        "count": 102,
+        "ms": 18.59
+      }
+    },
+    "frames": {
+      "BeginFrame": 103,
+      "DrawFrame": 89,
+      "DroppedFrame": 0
+    },
+    "layerActivations": 264,
+    "layoutsWithJavaScriptStack": 0,
+    "longTaskMs": []
+  }
+}

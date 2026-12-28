@@ -1,0 +1,25 @@
+---
+import { hero } from '../data/content';
+import { site } from '../data/site';
+import { heroPicture } from '../data/images';
+import CallToAction from './CallToAction.astro';
+import ResponsiveImage from './ResponsiveImage.astro';
+---
+<section id="beranda" class="hero dark" aria-labelledby="hero-title" tabindex="-1">
+  <span class="hero-threshold" data-hero-threshold aria-hidden="true"></span>
+  <div class="hero-copy">
+    <p class="category" lang="en">{site.descriptor}</p>
+    <h1 id="hero-title" aria-label={hero.titleLines.join(' ')}>
+      {hero.titleLines.map((line, index) => (
+        <span class="hero-line"><span data-hero-line>{line}{index === 0 && ' '}</span></span>
+      ))}
+    </h1>
+    <p class="lead" data-hero-lead>{hero.body}</p>
+    <div class="hero-actions">
+      <CallToAction label={hero.explore} href="#kopi" />
+      <CallToAction label={hero.contact} href={site.contact?.general ?? '#pesan'} variant="outline" arrow={false} />
+    </div>
+    <p class="disclosure">{hero.disclosure}</p>
+  </div>
+  <ResponsiveImage {...heroPicture} priority class="hero-photo" />
+</section>

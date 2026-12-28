@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+import type { ContactContext } from '../utils/whatsapp';
+
+interface Props {
+  label: string;
+  href: string;
+  variant?: 'primary' | 'outline' | 'text' | 'header';
+  context?: ContactContext;
+  closingLinks?: { general: string; beans: string };
+  arrow?: boolean;
+}
+
+const { label, href, variant = 'primary', context, closingLinks, arrow = true } = Astro.props;
+---
+<a class:list={['cta', `cta--${variant}`]} href={href} data-contact-context={context}
+  data-whatsapp-default={closingLinks?.general} data-whatsapp-beans={closingLinks?.beans}>
+  <span>{label}</span>
+  {arrow && <Icon name={href.startsWith('https://') ? 'external' : 'arrow'} />}
+</a>

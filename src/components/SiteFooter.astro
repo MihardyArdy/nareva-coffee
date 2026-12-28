@@ -1,0 +1,18 @@
+---
+import { site } from '../data/site';
+import Icon from './Icon.astro';
+---
+<footer class="site-footer dark">
+  <div class="shell">
+    <div class="footer-top">
+      <div>
+        <a class="wordmark" href="#beranda" aria-label={site.logoLabel}>
+          <img src="/brand/wordmark-light.svg" alt="" width="258" height="60" loading="lazy" />
+        </a>
+        <p class="footer-descriptor" lang="en">{site.descriptor}</p>
+      </div>
+      <a class="nav-link footer-up" href="#beranda">Kembali ke atas <Icon name="up" /></a>
+    </div>
+    <p class="disclosure footer-credit">{site.credit}</p>
+  </div>
+</footer>

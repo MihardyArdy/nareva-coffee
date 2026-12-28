@@ -1,0 +1,11 @@
+---
+import { site } from '../data/site';
+import CallToAction from './CallToAction.astro';
+---
+<ul class="header-links">
+  {site.nav.map(({ title, href }) => <li><a class="nav-link" href={href}>{title}</a></li>)}
+  <li class="header-contact">
+    <CallToAction variant="header" label={site.contact ? 'WhatsApp' : 'Kontak'}
+      href={site.contact?.general ?? '#pesan'} arrow={false} />
+  </li>
+</ul>

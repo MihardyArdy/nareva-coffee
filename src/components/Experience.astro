@@ -1,0 +1,17 @@
+---
+import { experience } from '../data/content';
+import { imageSizes } from '../data/images';
+import ResponsiveImage from './ResponsiveImage.astro';
+---
+<section id="ruang" class="section experience" aria-labelledby="experience-title" tabindex="-1">
+  <div class="shell editorial-grid experience-grid">
+    <div class="experience-intro">
+      <h2 id="experience-title">{experience.title}</h2>
+      <p class="lead">{experience.body}</p>
+      <p class="disclosure">{experience.disclosure}</p>
+    </div>
+    <ResponsiveImage image="lifestyle" sizes={imageSizes.lifestyle} class="experience-life" />
+    <p class="experience-support">{experience.support}</p>
+    <ResponsiveImage image="interior" sizes={imageSizes.interior} class="experience-interior" />
+  </div>
+</section>

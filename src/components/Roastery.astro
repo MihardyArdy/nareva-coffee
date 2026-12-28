@@ -1,0 +1,22 @@
+---
+import { roastery } from '../data/content';
+import { imageSizes } from '../data/images';
+import { site } from '../data/site';
+import CallToAction from './CallToAction.astro';
+import ResponsiveImage from './ResponsiveImage.astro';
+---
+<section id="roastery" class="section roastery dark" aria-labelledby="roastery-title" tabindex="-1">
+  <div class="shell editorial-grid roast-grid">
+    <div class="roast-copy">
+      <p class="category" lang="en">{roastery.category}</p>
+      <h2 id="roastery-title">{roastery.title}</h2>
+      <p class="lead">{roastery.body}</p>
+      <p class="disclosure">{roastery.disclosure}</p>
+    </div>
+    <ResponsiveImage image="packaging" sizes={imageSizes.roast} class="roast-photo" />
+    <div class="roast-actions">
+      <CallToAction label={roastery.brewLink} href="#manual-brew" variant="text" />
+      {site.contact && <CallToAction label={roastery.contactLink} href="#pesan" variant="text" context="beans" />}
+    </div>
+  </div>
+</section>

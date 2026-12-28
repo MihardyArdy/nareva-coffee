@@ -1,0 +1,24 @@
+---
+import { coffee, ritual } from '../data/content';
+import CallToAction from './CallToAction.astro';
+---
+<section id="ritual" class="section ritual" aria-labelledby="ritual-title" tabindex="-1">
+  <div class="shell editorial-grid ritual-grid">
+    <h2 id="ritual-title">{ritual.title}</h2>
+    <div class="ritual-list">
+      {ritual.prompts.map(({ question, reply, productId }) => {
+        const product = coffee.products.find(({ id }) => id === productId);
+        if (!product) throw new Error(`Pilihan Ritual tidak terdaftar: ${productId}`);
+        return (
+          <details class="ritual-row" name="ritual-choice">
+            <summary>{question}<span class="ritual-indicator" aria-hidden="true"></span></summary>
+            <div class="ritual-answer">
+              <p>{reply}</p>
+              <CallToAction label={`Lihat ${product.title}`} href={`#${productId}`} variant="text" />
+            </div>
+          </details>
+        );
+      })}
+    </div>
+  </div>
+</section>

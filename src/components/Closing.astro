@@ -1,0 +1,22 @@
+---
+import { closing, contactLabel } from '../data/content';
+import { site } from '../data/site';
+import CallToAction from './CallToAction.astro';
+---
+<section id="pesan" class="section closing dark" aria-labelledby="closing-title" tabindex="-1">
+  <div class="shell editorial-grid closing-inner">
+    <div class="closing-copy">
+      <h2 id="closing-title">{closing.title}</h2>
+      <p class="lead">{closing.body}</p>
+      <p class="disclosure">{closing.disclosure}</p>
+    </div>
+    <div class="closing-actions">
+      {site.contact ? (
+        <CallToAction label={contactLabel} href={site.contact.general} closingLinks={site.contact} />
+      ) : (
+        <p class="contact-status">{closing.inactiveMessage}</p>
+      )}
+      <CallToAction label={closing.explore} href="#kopi" variant="text" />
+    </div>
+  </div>
+</section>

@@ -1,0 +1,941 @@
+{
+  "sources": {
+    "hero": {
+      "path": "assets-original/01-hero-coffee-beans.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 1723249,
+      "sha256": "1d3124443cb20f69930a3d6b05c52260914eb67b48ba31d943fd31e132c5d380"
+    },
+    "espresso": {
+      "path": "assets-original/01-hero-espresso.png.png",
+      "width": 1672,
+      "height": 941,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2228753,
+      "sha256": "769ff0ba61f12e5dcd37e90483c4545e49d3d19299947c3987827158483c1cbc"
+    },
+    "beans": {
+      "path": "assets-original/02-bean-macro.png",
+      "width": 1122,
+      "height": 1402,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2238399,
+      "sha256": "cf1e1645a7f1eb168d745e076ff9c02f1663b81a447ff2d41d554a50d419e205"
+    },
+    "pour": {
+      "path": "assets-original/03-pourover-process.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2380135,
+      "sha256": "cf48ffbaf3169eb3a385d35f99fcfd7e32bb213a04c15867a607ac15ef557b0a"
+    },
+    "milk": {
+      "path": "assets-original/05-menu-milk-coffee.png",
+      "width": 1122,
+      "height": 1402,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 1850469,
+      "sha256": "45161199ec6471f98006bf9f24b02526330d0e767437ab457ed3ba2e93627f69"
+    },
+    "manual": {
+      "path": "assets-original/06-menu-manual-brew.png.jpeg",
+      "width": 1790,
+      "height": 2240,
+      "format": "jpeg",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2083997,
+      "sha256": "ab34f9b506ac051f3c5cf44a62962105f4fe1b718e52276de0c515df7ce7241f"
+    },
+    "packaging": {
+      "path": "assets-original/07-roastery-packaging.png",
+      "width": 1402,
+      "height": 1122,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2026034,
+      "sha256": "1699268c265ac7e2e1f5c24cd823a164f751ba61ce22db43917d88be60281cb0"
+    },
+    "interior": {
+      "path": "assets-original/08-coffee-bar-interior.png.jpeg",
+      "width": 2688,
+      "height": 1512,
+      "format": "jpeg",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2721998,
+      "sha256": "f16a7fbbbf9ff6a4d9d62abfa14a171538e7b7b944aafac782a67ee1d0e28fc7"
+    },
+    "lifestyle": {
+      "path": "assets-original/09-coffee-bar-lifestyle.png",
+      "width": 1086,
+      "height": 1448,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 1956703,
+      "sha256": "9b3ba5d0ccd14683c1963f2689afd337a91698f4d7d3011681542bdab7d69114"
+    },
+    "brandedPouch": {
+      "path": "assets-editorial/roastery-pouch-nareva.png",
+      "width": 1402,
+      "height": 1122,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2030824,
+      "sha256": "d7df225ed381a28fcd20ab4ee88f969111f58226b63e3bd482f55b271b1153e9"
+    },
+    "sharedCoffee": {
+      "path": "assets-editorial/coffee-bar-sharing.png",
+      "width": 1536,
+      "height": 1024,
+      "format": "png",
+      "space": "srgb",
+      "hasAlpha": false,
+      "hasProfile": false,
+      "orientation": 1,
+      "bytes": 2302153,
+      "sha256": "8ec8bd17dfb73ccf0abeb7e6a3bd4c7762f0e02c9784113e2907f865eb1f1d37"
+    }
+  },
+  "slots": {
+    "heroWide": {
+      "master": "hero",
+      "alt": "Biji kopi sangrai melayang di atas hamparan biji kopi.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1672,
+        "height": 941
+      },
+      "focal": [
+        0.5,
+        0.88
+      ],
+      "variants": [
+        {
+          "src": "/images/hero/hero-wide-w640.278a779a74.avif",
+          "format": "avif",
+          "width": 640,
+          "height": 360,
+          "bytes": 8276
+        },
+        {
+          "src": "/images/hero/hero-wide-w640.e05277ee11.webp",
+          "format": "webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 11190
+        },
+        {
+          "src": "/images/hero/hero-wide-w960.e4c0737a7c.avif",
+          "format": "avif",
+          "width": 960,
+          "height": 540,
+          "bytes": 13572
+        },
+        {
+          "src": "/images/hero/hero-wide-w960.de153f9d51.webp",
+          "format": "webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 20472
+        },
+        {
+          "src": "/images/hero/hero-wide-w1280.45a3c5aeac.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 720,
+          "bytes": 20550
+        },
+        {
+          "src": "/images/hero/hero-wide-w1280.987f77a514.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 30918
+        },
+        {
+          "src": "/images/hero/hero-wide-w1600.ab7fb86c92.avif",
+          "format": "avif",
+          "width": 1600,
+          "height": 900,
+          "bytes": 26716
+        },
+        {
+          "src": "/images/hero/hero-wide-w1600.1a07c607f2.webp",
+          "format": "webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 42106
+        },
+        {
+          "src": "/images/hero/hero-wide-w1672.6f236078e4.avif",
+          "format": "avif",
+          "width": 1672,
+          "height": 941,
+          "bytes": 28812
+        },
+        {
+          "src": "/images/hero/hero-wide-w1672.2b373888d9.webp",
+          "format": "webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 45016
+        }
+      ]
+    },
+    "heroPortrait": {
+      "master": "hero",
+      "alt": "Biji kopi sangrai melayang di atas hamparan biji kopi.",
+      "crop": {
+        "left": 1000,
+        "top": 0,
+        "width": 564,
+        "height": 941
+      },
+      "focal": [
+        0.83,
+        0.88
+      ],
+      "variants": [
+        {
+          "src": "/images/hero/hero-portrait-w320.2f71af6517.avif",
+          "format": "avif",
+          "width": 320,
+          "height": 534,
+          "bytes": 5633
+        },
+        {
+          "src": "/images/hero/hero-portrait-w320.c92120550c.webp",
+          "format": "webp",
+          "width": 320,
+          "height": 534,
+          "bytes": 8348
+        },
+        {
+          "src": "/images/hero/hero-portrait-w400.6a16f06666.avif",
+          "format": "avif",
+          "width": 400,
+          "height": 667,
+          "bytes": 7945
+        },
+        {
+          "src": "/images/hero/hero-portrait-w400.7142a69e5a.webp",
+          "format": "webp",
+          "width": 400,
+          "height": 667,
+          "bytes": 11600
+        },
+        {
+          "src": "/images/hero/hero-portrait-w500.0ed0f98d34.avif",
+          "format": "avif",
+          "width": 500,
+          "height": 834,
+          "bytes": 10558
+        },
+        {
+          "src": "/images/hero/hero-portrait-w500.5872a30322.webp",
+          "format": "webp",
+          "width": 500,
+          "height": 834,
+          "bytes": 16106
+        },
+        {
+          "src": "/images/hero/hero-portrait-w564.dd847ae11e.avif",
+          "format": "avif",
+          "width": 564,
+          "height": 941,
+          "bytes": 12175
+        },
+        {
+          "src": "/images/hero/hero-portrait-w564.18a12276b6.webp",
+          "format": "webp",
+          "width": 564,
+          "height": 941,
+          "bytes": 19080
+        }
+      ]
+    },
+    "espressoMenu": {
+      "master": "espresso",
+      "alt": "Espresso dalam cangkir keramik berwarna cokelat gelap.",
+      "crop": {
+        "left": 450,
+        "top": 0,
+        "width": 1175,
+        "height": 940
+      },
+      "focal": [
+        0.66,
+        0.63
+      ],
+      "variants": [
+        {
+          "src": "/images/coffee/espresso-menu-w384.de2cafd2af.avif",
+          "format": "avif",
+          "width": 384,
+          "height": 307,
+          "bytes": 7607
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w384.2781244667.webp",
+          "format": "webp",
+          "width": 384,
+          "height": 307,
+          "bytes": 12700
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w640.2d6d71edbb.avif",
+          "format": "avif",
+          "width": 640,
+          "height": 512,
+          "bytes": 17816
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w640.7bd8ef77cf.webp",
+          "format": "webp",
+          "width": 640,
+          "height": 512,
+          "bytes": 28668
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w768.cd4ff6c907.avif",
+          "format": "avif",
+          "width": 768,
+          "height": 614,
+          "bytes": 24758
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w768.ee205814d9.webp",
+          "format": "webp",
+          "width": 768,
+          "height": 614,
+          "bytes": 39936
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w960.65dfe47821.avif",
+          "format": "avif",
+          "width": 960,
+          "height": 768,
+          "bytes": 34756
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w960.e8517583bc.webp",
+          "format": "webp",
+          "width": 960,
+          "height": 768,
+          "bytes": 55638
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w1175.074f8ad2c5.avif",
+          "format": "avif",
+          "width": 1175,
+          "height": 940,
+          "bytes": 47233
+        },
+        {
+          "src": "/images/coffee/espresso-menu-w1175.7afdf7b243.webp",
+          "format": "webp",
+          "width": 1175,
+          "height": 940,
+          "bytes": 77194
+        }
+      ]
+    },
+    "pourOver": {
+      "master": "pour",
+      "alt": "Seduhan pour-over dengan aliran air dari ketel ke dripper keramik.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1536,
+        "height": 1024
+      },
+      "focal": [
+        0.58,
+        0.54
+      ],
+      "variants": [
+        {
+          "src": "/images/philosophy/pourover-process-w384.c24497963e.avif",
+          "format": "avif",
+          "width": 384,
+          "height": 256,
+          "bytes": 7413
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w384.ed408b0979.webp",
+          "format": "webp",
+          "width": 384,
+          "height": 256,
+          "bytes": 11740
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w480.1ead824ee0.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 320,
+          "bytes": 10262
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w480.bd4f0b9a1e.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 16460
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w768.42de9ad0e1.avif",
+          "format": "avif",
+          "width": 768,
+          "height": 512,
+          "bytes": 21437
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w768.f99dfd7b10.webp",
+          "format": "webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 35026
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w1024.88f815393b.avif",
+          "format": "avif",
+          "width": 1024,
+          "height": 683,
+          "bytes": 35733
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w1024.0e19de7181.webp",
+          "format": "webp",
+          "width": 1024,
+          "height": 683,
+          "bytes": 57046
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w1200.441277538c.avif",
+          "format": "avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 46422
+        },
+        {
+          "src": "/images/philosophy/pourover-process-w1200.2193907a3e.webp",
+          "format": "webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 74084
+        }
+      ]
+    },
+    "milkCoffee": {
+      "master": "milk",
+      "alt": "Kopi susu dengan microfoam dan latte art sederhana.",
+      "crop": {
+        "left": 122,
+        "top": 455,
+        "width": 880,
+        "height": 660
+      },
+      "focal": [
+        0.52,
+        0.59
+      ],
+      "variants": [
+        {
+          "src": "/images/coffee/milk-coffee-w120.0386855b6b.avif",
+          "format": "avif",
+          "width": 120,
+          "height": 90,
+          "bytes": 1282
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w120.a78f68e7da.webp",
+          "format": "webp",
+          "width": 120,
+          "height": 90,
+          "bytes": 1636
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w192.03be86aa0b.avif",
+          "format": "avif",
+          "width": 192,
+          "height": 144,
+          "bytes": 2120
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w192.a1d02052ec.webp",
+          "format": "webp",
+          "width": 192,
+          "height": 144,
+          "bytes": 2786
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w288.5c0950f4f7.avif",
+          "format": "avif",
+          "width": 288,
+          "height": 216,
+          "bytes": 3512
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w288.3d2eb180b2.webp",
+          "format": "webp",
+          "width": 288,
+          "height": 216,
+          "bytes": 5012
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w384.546343e072.avif",
+          "format": "avif",
+          "width": 384,
+          "height": 288,
+          "bytes": 5294
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w384.a34e7b7418.webp",
+          "format": "webp",
+          "width": 384,
+          "height": 288,
+          "bytes": 7612
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w640.e9ff115d85.avif",
+          "format": "avif",
+          "width": 640,
+          "height": 480,
+          "bytes": 11424
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w640.28ccd4bd12.webp",
+          "format": "webp",
+          "width": 640,
+          "height": 480,
+          "bytes": 16808
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w880.916c2fd4b6.avif",
+          "format": "avif",
+          "width": 880,
+          "height": 660,
+          "bytes": 18280
+        },
+        {
+          "src": "/images/coffee/milk-coffee-w880.064ac85138.webp",
+          "format": "webp",
+          "width": 880,
+          "height": 660,
+          "bytes": 27014
+        }
+      ]
+    },
+    "manualBrew": {
+      "master": "manual",
+      "alt": "Kopi filter dalam cangkir kaca dengan carafe di belakangnya.",
+      "crop": {
+        "left": 140,
+        "top": 80,
+        "width": 1590,
+        "height": 2120
+      },
+      "focal": [
+        0.49,
+        0.62
+      ],
+      "variants": [
+        {
+          "src": "/images/coffee/manual-brew-w120.fed0f32d79.avif",
+          "format": "avif",
+          "width": 120,
+          "height": 160,
+          "bytes": 1988
+        },
+        {
+          "src": "/images/coffee/manual-brew-w120.604b310bfa.webp",
+          "format": "webp",
+          "width": 120,
+          "height": 160,
+          "bytes": 2528
+        },
+        {
+          "src": "/images/coffee/manual-brew-w192.52a751d27f.avif",
+          "format": "avif",
+          "width": 192,
+          "height": 256,
+          "bytes": 3731
+        },
+        {
+          "src": "/images/coffee/manual-brew-w192.a0ce98554f.webp",
+          "format": "webp",
+          "width": 192,
+          "height": 256,
+          "bytes": 4940
+        },
+        {
+          "src": "/images/coffee/manual-brew-w288.49d5f2f95e.avif",
+          "format": "avif",
+          "width": 288,
+          "height": 384,
+          "bytes": 6560
+        },
+        {
+          "src": "/images/coffee/manual-brew-w288.43277d43b4.webp",
+          "format": "webp",
+          "width": 288,
+          "height": 384,
+          "bytes": 9138
+        },
+        {
+          "src": "/images/coffee/manual-brew-w384.d0a63b382a.avif",
+          "format": "avif",
+          "width": 384,
+          "height": 512,
+          "bytes": 9990
+        },
+        {
+          "src": "/images/coffee/manual-brew-w384.0109bf8a0f.webp",
+          "format": "webp",
+          "width": 384,
+          "height": 512,
+          "bytes": 13966
+        },
+        {
+          "src": "/images/coffee/manual-brew-w480.e833561af3.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 640,
+          "bytes": 14244
+        },
+        {
+          "src": "/images/coffee/manual-brew-w480.ea2cb0ae45.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 20200
+        }
+      ]
+    },
+    "packaging": {
+      "master": "brandedPouch",
+      "alt": "Konsep kemasan biji kopi Nareva dengan label oat pada pouch espresso.",
+      "crop": {
+        "left": 1,
+        "top": 1,
+        "width": 1400,
+        "height": 1120
+      },
+      "focal": [
+        0.54,
+        0.5
+      ],
+      "variants": [
+        {
+          "src": "/images/roastery/packaging-w384.252750732b.avif",
+          "format": "avif",
+          "width": 384,
+          "height": 307,
+          "bytes": 3658
+        },
+        {
+          "src": "/images/roastery/packaging-w384.7999620bd6.webp",
+          "format": "webp",
+          "width": 384,
+          "height": 307,
+          "bytes": 5070
+        },
+        {
+          "src": "/images/roastery/packaging-w640.cf7eb1a6c2.avif",
+          "format": "avif",
+          "width": 640,
+          "height": 512,
+          "bytes": 7611
+        },
+        {
+          "src": "/images/roastery/packaging-w640.ebbe9b2ba0.webp",
+          "format": "webp",
+          "width": 640,
+          "height": 512,
+          "bytes": 12250
+        },
+        {
+          "src": "/images/roastery/packaging-w768.5167a956e9.avif",
+          "format": "avif",
+          "width": 768,
+          "height": 614,
+          "bytes": 11049
+        },
+        {
+          "src": "/images/roastery/packaging-w768.8e7a360823.webp",
+          "format": "webp",
+          "width": 768,
+          "height": 614,
+          "bytes": 17394
+        },
+        {
+          "src": "/images/roastery/packaging-w960.cc7f85375b.avif",
+          "format": "avif",
+          "width": 960,
+          "height": 768,
+          "bytes": 17817
+        },
+        {
+          "src": "/images/roastery/packaging-w960.d8c74455fa.webp",
+          "format": "webp",
+          "width": 960,
+          "height": 768,
+          "bytes": 29338
+        },
+        {
+          "src": "/images/roastery/packaging-w1280.590181d568.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 1024,
+          "bytes": 32413
+        },
+        {
+          "src": "/images/roastery/packaging-w1280.c6482406eb.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 1024,
+          "bytes": 54578
+        },
+        {
+          "src": "/images/roastery/packaging-w1400.5f328c7cbc.avif",
+          "format": "avif",
+          "width": 1400,
+          "height": 1120,
+          "bytes": 41369
+        },
+        {
+          "src": "/images/roastery/packaging-w1400.4eb4c2f7da.webp",
+          "format": "webp",
+          "width": 1400,
+          "height": 1120,
+          "bytes": 64710
+        }
+      ]
+    },
+    "interior": {
+      "master": "interior",
+      "alt": "Ilustrasi konsep interior coffee bar dengan meja kayu, batu, dan cahaya alami.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 2688,
+        "height": 1512
+      },
+      "focal": [
+        0.54,
+        0.51
+      ],
+      "variants": [
+        {
+          "src": "/images/experience/interior-w320.7b7f670bef.avif",
+          "format": "avif",
+          "width": 320,
+          "height": 180,
+          "bytes": 4414
+        },
+        {
+          "src": "/images/experience/interior-w320.79e1951825.webp",
+          "format": "webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 7202
+        },
+        {
+          "src": "/images/experience/interior-w480.375f06616a.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 270,
+          "bytes": 7882
+        },
+        {
+          "src": "/images/experience/interior-w480.903f88e01a.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 270,
+          "bytes": 12918
+        },
+        {
+          "src": "/images/experience/interior-w640.10ff182917.avif",
+          "format": "avif",
+          "width": 640,
+          "height": 360,
+          "bytes": 12558
+        },
+        {
+          "src": "/images/experience/interior-w640.3a02158288.webp",
+          "format": "webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 20148
+        },
+        {
+          "src": "/images/experience/interior-w960.8e09d57e96.avif",
+          "format": "avif",
+          "width": 960,
+          "height": 540,
+          "bytes": 24466
+        },
+        {
+          "src": "/images/experience/interior-w960.d1785ea3e2.webp",
+          "format": "webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 40180
+        }
+      ]
+    },
+    "lifestyle": {
+      "master": "sharedCoffee",
+      "alt": "Ilustrasi dua teman berbagi secangkir kopi di meja dekat jendela.",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1536,
+        "height": 1024
+      },
+      "focal": [
+        0.5,
+        0.62
+      ],
+      "variants": [
+        {
+          "src": "/images/experience/lifestyle-w384.c528446cf2.avif",
+          "format": "avif",
+          "width": 384,
+          "height": 256,
+          "bytes": 8883
+        },
+        {
+          "src": "/images/experience/lifestyle-w384.0a1cddd3e2.webp",
+          "format": "webp",
+          "width": 384,
+          "height": 256,
+          "bytes": 13946
+        },
+        {
+          "src": "/images/experience/lifestyle-w480.2ab31d3431.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 320,
+          "bytes": 12260
+        },
+        {
+          "src": "/images/experience/lifestyle-w480.5fa289dc11.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 19396
+        },
+        {
+          "src": "/images/experience/lifestyle-w768.babf49d4db.avif",
+          "format": "avif",
+          "width": 768,
+          "height": 512,
+          "bytes": 23725
+        },
+        {
+          "src": "/images/experience/lifestyle-w768.bbbdd1a617.webp",
+          "format": "webp",
+          "width": 768,
+          "height": 512,
+          "bytes": 36804
+        },
+        {
+          "src": "/images/experience/lifestyle-w1024.3437576be3.avif",
+          "format": "avif",
+          "width": 1024,
+          "height": 683,
+          "bytes": 37282
+        },
+        {
+          "src": "/images/experience/lifestyle-w1024.a77610f596.webp",
+          "format": "webp",
+          "width": 1024,
+          "height": 683,
+          "bytes": 55688
+        },
+        {
+          "src": "/images/experience/lifestyle-w1280.de648c4926.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 853,
+          "bytes": 52703
+        },
+        {
+          "src": "/images/experience/lifestyle-w1280.59cde2f54d.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 77734
+        },
+        {
+          "src": "/images/experience/lifestyle-w1536.5b902a7b9a.avif",
+          "format": "avif",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 69233
+        },
+        {
+          "src": "/images/experience/lifestyle-w1536.e6c2a7e8f7.webp",
+          "format": "webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 99902
+        }
+      ]
+    }
+  },
+  "social": {
+    "src": "/social/nareva-coffee.jpg",
+    "width": 1200,
+    "height": 630,
+    "master": "hero",
+    "crop": {
+      "left": 0,
+      "top": 58,
+      "width": 1672,
+      "height": 878
+    },
+    "alt": "Wordmark Nareva Coffee di tengah biji kopi sangrai yang melayang.",
+    "bytes": 52496,
+    "sha256": "17742fa7ecc3bb3a87772a4d1e54b7294d11a6cfecb8ea1bc3941d9a2aafcd6c"
+  }
+}

@@ -1,0 +1,33 @@
+---
+import { images, imageSrcset, type ImageKey } from '../data/images';
+
+interface Props {
+  image: ImageKey;
+  mobile?: { image: ImageKey; media: string };
+  sizes: string;
+  alt?: string;
+  priority?: boolean;
+  class?: string;
+}
+
+const { image, mobile, sizes, alt, priority = false, class: className } = Astro.props;
+const base = images[image];
+const alternatives = mobile ? [mobile, { image, media: undefined }] : [{ image, media: undefined }];
+const formats = ['avif', 'webp'] as const;
+const sourceSizes = priority ? sizes : `auto, ${sizes}`;
+const fallback = base.variants.find((variant) => variant.format === 'webp' && variant.width >= 640) ??
+  base.variants.find((variant) => variant.format === 'webp');
+if (!fallback) throw new Error(`Varian WebP hilang untuk ${image}`);
+---
+<div class:list={['media', className]} style={{ '--media-ratio': `${base.crop.width} / ${base.crop.height}` }}>
+  <picture>
+    {alternatives.flatMap(({ image: key, media }) => formats.map((format) => (
+      <source type={`image/${format}`} media={media} srcset={imageSrcset(key, format)} sizes={sourceSizes}
+        width={images[key].crop.width} height={images[key].crop.height} />
+    )))}
+    <img src={fallback.src} srcset={imageSrcset(image, 'webp')} sizes={sourceSizes} alt={alt ?? base.alt}
+      width={fallback.width} height={fallback.height}
+      loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : undefined}
+      decoding={priority ? 'sync' : 'async'} />
+  </picture>
+</div>

@@ -1,0 +1,14 @@
+---
+import { philosophy } from '../data/content';
+import { imageSizes } from '../data/images';
+import ResponsiveImage from './ResponsiveImage.astro';
+---
+<section id="filosofi" class="section philosophy" aria-labelledby="philosophy-title" tabindex="-1">
+  <div class="shell editorial-grid philosophy-grid">
+    <div class="philosophy-copy">
+      <h2 id="philosophy-title">{philosophy.title}</h2>
+      <p class="lead">{philosophy.body}</p>
+    </div>
+    <ResponsiveImage image="pourOver" sizes={imageSizes.process} class="philosophy-process" />
+  </div>
+</section>

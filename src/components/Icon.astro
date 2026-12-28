@@ -1,0 +1,15 @@
+---
+interface Props { name: 'arrow' | 'up' | 'external' | 'menu' | 'close' }
+const { name } = Astro.props;
+const paths = {
+  arrow: 'M3.5 10h12.75m-5-5 5 5-5 5',
+  up: 'M10 16.5V3.75m-5 5 5-5 5 5',
+  external: 'M5 15 15 5M6 5h9v9',
+  menu: 'M2.75 6.75h14.5m-14.5 6.5h14.5',
+  close: 'm4.5 4.5 11 11m0-11-11 11',
+};
+---
+<svg class="icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"
+  fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d={paths[name]} />
+</svg>

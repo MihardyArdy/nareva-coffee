@@ -1,0 +1,71 @@
+---
+import { site } from '../data/site';
+import { heroPicture, heroPreloads, imageSrcset, socialImage } from '../data/images';
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  home?: boolean;
+}
+
+const { title = site.title, description = site.description, home = false } = Astro.props;
+const canonical = home && Astro.site ? new URL('/', Astro.site).href : undefined;
+const image = canonical ? new URL(socialImage.src, canonical).href : undefined;
+const website = canonical ? JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  url: canonical,
+  description,
+  inLanguage: site.lang,
+  creator: { '@type': 'Organization', name: 'Alurnova' },
+}).replace(/</g, '\\u003c') : undefined;
+---
+<!doctype html>
+<html lang={site.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1C1916" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={home && __NAREVA_INDEXABLE__ ? 'index, follow' : 'noindex, follow'} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {canonical && image && (
+      <>
+        <link rel="canonical" href={canonical} />
+        <meta property="og:url" content={canonical} />
+        <meta property="og:image" content={image} />
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content={String(socialImage.width)} />
+        <meta property="og:image:height" content={String(socialImage.height)} />
+        <meta property="og:image:alt" content={socialImage.alt} />
+        <meta name="twitter:image" content={image} />
+        <meta name="twitter:image:alt" content={socialImage.alt} />
+        <script is:inline type="application/ld+json" set:html={website} />
+      </>
+    )}
+    <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg" />
+    {home && (
+      <>
+        <link rel="preload" href="/fonts/bodoni-moda-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+        <link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+        {heroPreloads.map(({ image, media }) => (
+          <link rel="preload" as="image" type="image/avif" media={media}
+            imagesrcset={imageSrcset(image, 'avif')} imagesizes={heroPicture.sizes} fetchpriority="high" />
+        ))}
+      </>
+    )}
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

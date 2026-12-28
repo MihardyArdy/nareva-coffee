@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "compatibility_date": "2026-12-27",
+  "send_metrics": false,
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "env": {
+    "production": {
+      "name": "nareva-coffee",
+      "workers_dev": false,
+      "preview_urls": false,
+      "routes": [
+        { "pattern": "nareva.alurnova.biz.id", "custom_domain": true }
+      ],
+      "assets": {
+        "directory": "./dist-production",
+        "not_found_handling": "404-page",
+        "html_handling": "auto-trailing-slash"
+      }
+    }
+  }
+}

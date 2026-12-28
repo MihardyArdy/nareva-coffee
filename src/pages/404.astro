@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CallToAction from '../components/CallToAction.astro';
+---
+<BaseLayout title="Halaman tidak ditemukan — Nareva Coffee"
+  description="Halaman yang kamu cari tidak ditemukan. Kembali ke beranda Nareva Coffee.">
+  <main class="dark not-found">
+    <div class="shell">
+      <a class="wordmark" href="/" aria-label="Nareva Coffee — kembali ke beranda">
+        <img src="/brand/wordmark-light.svg" width="258" height="60" alt="" />
+      </a>
+      <h1>Halaman tidak ditemukan.</h1>
+      <CallToAction label="Kembali ke beranda" href="/" />
+    </div>
+  </main>
+</BaseLayout>

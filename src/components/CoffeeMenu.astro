@@ -1,0 +1,28 @@
+---
+import { coffee } from '../data/content';
+import { imageSizes } from '../data/images';
+import CallToAction from './CallToAction.astro';
+import ResponsiveImage from './ResponsiveImage.astro';
+---
+<section id="kopi" class="section coffee" aria-labelledby="coffee-title" tabindex="-1">
+  <div class="shell">
+    <div class="coffee-intro">
+      <h2 id="coffee-title">{coffee.title}</h2>
+      <p class="lead">{coffee.intro}</p>
+      <p class="disclosure">{coffee.disclosure}</p>
+      <CallToAction label={coffee.cta} href="#ritual" variant="text" />
+    </div>
+    <div class="editorial-grid coffee-gallery">
+      {coffee.products.map(({ id, title, description, imageKey }) => (
+        <article id={id} class:list={['coffee-item', id === 'espresso' && 'coffee-item--feature']}
+          aria-labelledby={`${id}-title`} tabindex="-1">
+          <ResponsiveImage image={imageKey} sizes={imageSizes[imageKey]} />
+          <div class="coffee-item-copy">
+            <h3 id={`${id}-title`}>{title}</h3>
+            <p>{description}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+---
+import { site } from '../data/site';
+import Icon from './Icon.astro';
+import HeaderLinks from './HeaderLinks.astro';
+---
+<a class="skip-link" href="#konten">Lewati ke konten utama</a>
+<header class="site-header dark" data-menu-header>
+  <div class="shell header-inner">
+    <a class="wordmark" href="#beranda" aria-label={site.logoLabel}>
+      <img src="/brand/wordmark-light.svg" alt="" width="258" height="60" />
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <HeaderLinks />
+    </nav>
+    <button class="menu-open icon-button" type="button" aria-label="Buka menu" aria-expanded="false"
+      aria-controls="mobile-menu" data-menu-open>
+      <Icon name="menu" />
+    </button>
+    <details class="menu-fallback">
+      <summary class="icon-button"><Icon name="menu" /><span class="sr-only">Buka menu</span></summary>
+      <nav aria-label="Navigasi utama"><HeaderLinks /></nav>
+    </details>
+  </div>
+  <dialog class="mobile-menu" id="mobile-menu" aria-label="Menu navigasi" data-menu-dialog>
+    <div class="shell">
+      <div class="menu-top">
+        <a class="wordmark" href="#beranda" aria-label={site.logoLabel}>
+          <img src="/brand/wordmark-light.svg" alt="" width="258" height="60" />
+        </a>
+        <button type="button" class="icon-button" aria-label="Tutup menu" autofocus data-menu-close>
+          <Icon name="close" />
+        </button>
+      </div>
+      <nav aria-label="Navigasi utama"><HeaderLinks /></nav>
+    </div>
+  </dialog>
+</header>
+<script>
+  import '../scripts/navigation';
+</script>

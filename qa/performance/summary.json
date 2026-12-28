@@ -1,0 +1,332 @@
+{
+  "lighthouse": {
+    "mobile": [
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 66,
+        "indexable": false,
+        "lcpMs": 843,
+        "cls": 0,
+        "tbtMs": 0,
+        "screen": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 1376,
+        "lighthouseVersion": "13.9.1"
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 66,
+        "indexable": false,
+        "lcpMs": 844,
+        "cls": 0,
+        "tbtMs": 4,
+        "screen": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 1355,
+        "lighthouseVersion": "13.9.1"
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 66,
+        "indexable": false,
+        "lcpMs": 879,
+        "cls": 0,
+        "tbtMs": 62,
+        "screen": {
+          "mobile": true,
+          "width": 412,
+          "height": 823,
+          "deviceScaleFactor": 1.75,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate",
+        "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 1282.5,
+        "lighthouseVersion": "13.9.1"
+      }
+    ],
+    "desktop": [
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 66,
+        "indexable": false,
+        "lcpMs": 290,
+        "cls": 0,
+        "tbtMs": 0,
+        "screen": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 1112,
+        "lighthouseVersion": "13.9.1"
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 66,
+        "indexable": false,
+        "lcpMs": 277,
+        "cls": 0,
+        "tbtMs": 0,
+        "screen": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 1405,
+        "lighthouseVersion": "13.9.1"
+      },
+      {
+        "performance": 100,
+        "accessibility": 100,
+        "bestPractices": 100,
+        "seo": 66,
+        "indexable": false,
+        "lcpMs": 258,
+        "cls": 0,
+        "tbtMs": 0,
+        "screen": {
+          "mobile": false,
+          "width": 1440,
+          "height": 900,
+          "deviceScaleFactor": 1,
+          "disabled": false
+        },
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate",
+        "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "benchmarkIndex": 1422,
+        "lighthouseVersion": "13.9.1"
+      }
+    ]
+  },
+  "transfers": {
+    "mobile": {
+      "hero": "/images/hero/hero-portrait-w564.dd847ae11e.avif",
+      "heroBytes": 12175,
+      "heroInitiator": "link",
+      "heroStartMs": 194,
+      "initialBytes": 209324,
+      "initialNonImageBytes": 129276,
+      "fullImageBytes": 220916,
+      "sources": [
+        {
+          "path": "/images/hero/hero-portrait-w564.dd847ae11e.avif",
+          "transferred": 12475,
+          "body": 12175,
+          "initiator": "link",
+          "startMs": 194
+        },
+        {
+          "path": "/images/philosophy/bean-macro-w768.9dab01789c.avif",
+          "transferred": 45836,
+          "body": 45536,
+          "initiator": "img",
+          "startMs": 661
+        },
+        {
+          "path": "/images/philosophy/pourover-process-w768.42de9ad0e1.avif",
+          "transferred": 21737,
+          "body": 21437,
+          "initiator": "img",
+          "startMs": 661
+        },
+        {
+          "path": "/images/coffee/espresso-menu-w728.f40dc0845e.avif",
+          "transferred": 32155,
+          "body": 31855,
+          "initiator": "img",
+          "startMs": 2617
+        },
+        {
+          "path": "/images/coffee/milk-coffee-w800.1b82263de4.avif",
+          "transferred": 23299,
+          "body": 22999,
+          "initiator": "img",
+          "startMs": 2666
+        },
+        {
+          "path": "/images/coffee/manual-brew-w800.ac04b0e753.avif",
+          "transferred": 30542,
+          "body": 30242,
+          "initiator": "img",
+          "startMs": 2767
+        },
+        {
+          "path": "/images/roastery/packaging-w768.76f754db76.avif",
+          "transferred": 14265,
+          "body": 13965,
+          "initiator": "img",
+          "startMs": 3684
+        },
+        {
+          "path": "/images/experience/interior-w768.9d1a964739.avif",
+          "transferred": 17060,
+          "body": 16760,
+          "initiator": "img",
+          "startMs": 3735
+        },
+        {
+          "path": "/images/experience/lifestyle-w768.09bc18781a.avif",
+          "transferred": 23547,
+          "body": 23247,
+          "initiator": "img",
+          "startMs": 3735
+        }
+      ]
+    },
+    "desktop": {
+      "hero": "/images/hero/hero-wide-w1672.6f236078e4.avif",
+      "heroBytes": 28812,
+      "heroInitiator": "link",
+      "heroStartMs": 24,
+      "initialBytes": 281891,
+      "initialNonImageBytes": 139136,
+      "fullImageBytes": 486847,
+      "sources": [
+        {
+          "path": "/images/hero/hero-wide-w1672.6f236078e4.avif",
+          "transferred": 29112,
+          "body": 28812,
+          "initiator": "link",
+          "startMs": 24
+        },
+        {
+          "path": "/images/philosophy/bean-macro-w1120.7f84ea2ca7.avif",
+          "transferred": 77610,
+          "body": 77310,
+          "initiator": "img",
+          "startMs": 211
+        },
+        {
+          "path": "/images/philosophy/pourover-process-w1024.88f815393b.avif",
+          "transferred": 36033,
+          "body": 35733,
+          "initiator": "img",
+          "startMs": 212
+        },
+        {
+          "path": "/images/coffee/espresso-menu-w728.f40dc0845e.avif",
+          "transferred": 32155,
+          "body": 31855,
+          "initiator": "img",
+          "startMs": 3092
+        },
+        {
+          "path": "/images/coffee/milk-coffee-w920.35794fb71a.avif",
+          "transferred": 28329,
+          "body": 28029,
+          "initiator": "img",
+          "startMs": 3092
+        },
+        {
+          "path": "/images/coffee/manual-brew-w1200.d8807eacc5.avif",
+          "transferred": 54849,
+          "body": 54549,
+          "initiator": "img",
+          "startMs": 3093
+        },
+        {
+          "path": "/images/roastery/packaging-w1400.3edbf502d6.avif",
+          "transferred": 34972,
+          "body": 34672,
+          "initiator": "img",
+          "startMs": 4125
+        },
+        {
+          "path": "/images/experience/interior-w2560.45f5fbe859.avif",
+          "transferred": 156147,
+          "body": 155847,
+          "initiator": "img",
+          "startMs": 4275
+        },
+        {
+          "path": "/images/experience/lifestyle-w1086.9d732690cb.avif",
+          "transferred": 37640,
+          "body": 37340,
+          "initiator": "img",
+          "startMs": 4275
+        }
+      ]
+    }
+  }
+}

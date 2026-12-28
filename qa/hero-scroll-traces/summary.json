@@ -1,0 +1,146 @@
+{
+  "nareva-desktop": {
+    "url": "http://127.0.0.1:4178/",
+    "engine": "Lenis",
+    "wheel": {
+      "totalPx": 559,
+      "frameChanges": 59,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 617,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "trackpadLike": {
+      "totalPx": 524,
+      "frameChanges": 79,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 933,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "anchor": {
+      "totalPx": 2834,
+      "frameChanges": 57,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 567,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "mainThread": {
+      "Layout": {
+        "count": 41,
+        "ms": 8.35
+      },
+      "UpdateLayoutTree": {
+        "count": 317,
+        "ms": 45.28
+      },
+      "Paint": {
+        "count": 109,
+        "ms": 66.93
+      },
+      "PrePaint": {
+        "count": 525,
+        "ms": 47.92
+      },
+      "Commit": {
+        "count": 290,
+        "ms": 45.8
+      }
+    },
+    "frames": {
+      "BeginFrame": 290,
+      "DrawFrame": 229,
+      "DroppedFrame": 0
+    },
+    "layerActivations": 684,
+    "layoutsWithJavaScriptStack": 0,
+    "longTaskMs": []
+  },
+  "nareva-touch": {
+    "url": "http://127.0.0.1:4178/",
+    "engine": "native",
+    "touch": {
+      "totalPx": 405,
+      "frameChanges": 14,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 683,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "mainThread": {
+      "Layout": {
+        "count": 10,
+        "ms": 3.15
+      },
+      "UpdateLayoutTree": {
+        "count": 106,
+        "ms": 18.86
+      },
+      "Paint": {
+        "count": 61,
+        "ms": 26.92
+      },
+      "PrePaint": {
+        "count": 112,
+        "ms": 18.39
+      },
+      "Commit": {
+        "count": 96,
+        "ms": 21.99
+      }
+    },
+    "frames": {
+      "BeginFrame": 96,
+      "DrawFrame": 89,
+      "DroppedFrame": 0
+    },
+    "layerActivations": 264,
+    "layoutsWithJavaScriptStack": 0,
+    "longTaskMs": []
+  },
+  "veyra": {
+    "url": "https://veyra-studio.alurnova.biz.id/",
+    "engine": "Lenis",
+    "wheel": {
+      "totalPx": 559,
+      "frameChanges": 59,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 617,
+      "largestActiveFrameGapMs": 16.7
+    },
+    "trackpadLike": {
+      "totalPx": 524,
+      "frameChanges": 95,
+      "oppositeFrames": 0,
+      "onsetTo95Ms": 1233,
+      "largestActiveFrameGapMs": 16.8
+    },
+    "mainThread": {
+      "Layout": {
+        "count": 24,
+        "ms": 3.35
+      },
+      "UpdateLayoutTree": {
+        "count": 520,
+        "ms": 52.19
+      },
+      "Paint": {
+        "count": 177,
+        "ms": 92.59
+      },
+      "PrePaint": {
+        "count": 401,
+        "ms": 58.44
+      },
+      "Commit": {
+        "count": 230,
+        "ms": 84.17
+      }
+    },
+    "frames": {
+      "BeginFrame": 231,
+      "DrawFrame": 201,
+      "DroppedFrame": 2
+    },
+    "layerActivations": 691,
+    "layoutsWithJavaScriptStack": 0,
+    "longTaskMs": []
+  }
+}
