@@ -8,8 +8,7 @@ const normalMotion = '(prefers-reduced-motion: no-preference)';
 export function initMotion() {
   gsap.registerPlugin(ScrollTrigger);
   const media = gsap.matchMedia();
-  let heroPlayed = false;
-  const playedSections = new WeakSet<Element>();
+  const played = new WeakSet<Element>();
 
   media.add({
     normal: normalMotion,
@@ -17,43 +16,22 @@ export function initMotion() {
   }, ({ conditions }) => {
     if (!conditions?.normal) return;
 
-    const now = performance.now();
-    const firstPaint = performance.getEntriesByName('first-contentful-paint')[0];
-    if (!heroPlayed && (!location.hash || location.hash === '#beranda') &&
-        window.scrollY < 24 && now < 1400 && (!firstPaint || now - firstPaint.startTime < 340)) {
-      heroPlayed = true;
-      const opening = gsap.timeline({ defaults: { immediateRender: false, clearProps: 'transform' } });
-      opening
-        .fromTo('.hero-photo img', { scaleX: 1.1, scaleY: 1.1 }, {
-          scaleX: 1, scaleY: 1, duration: 3.1, ease: 'power2.out',
-        }, 0)
-        .fromTo('[data-hero-line]', { yPercent: 78 }, {
-          yPercent: 0, duration: 1.2, stagger: .12, ease: 'power4.out',
-        }, .035)
-        .fromTo('[data-hero-lead]', { y: 12 }, {
-          y: 0, duration: .78, ease: 'power3.out',
-        }, .29)
-        .fromTo('.hero-actions .cta', { y: 8, opacity: .8 }, {
-          y: 0, opacity: 1, duration: .65, stagger: .12, ease: 'power3.out', clearProps: 'transform,opacity',
-        }, .48);
-    }
-
-    for (const section of document.querySelectorAll('main > section:not(#beranda)')) {
-      const heading = section.querySelector('h2');
-      if (!heading || playedSections.has(section)) continue;
-      gsap.fromTo(heading, { y: 18, opacity: .72 }, {
-        y: 0, opacity: 1, duration: .68, ease: 'power3.out', immediateRender: false,
+    for (const heading of document.querySelectorAll('.section-title-mask')) {
+      const text = heading.firstElementChild;
+      if (!text || played.has(heading) || ScrollTrigger.isInViewport(heading, .25)) continue;
+      gsap.fromTo(text, { yPercent: 68, opacity: .82 }, {
+        yPercent: 0, opacity: 1, duration: .88, ease: 'power3.out', immediateRender: false,
         clearProps: 'transform,opacity',
-        onStart: () => { playedSections.add(section); },
-        scrollTrigger: { trigger: heading, start: 'top 88%', once: true },
+        onStart: () => { played.add(heading); },
+        scrollTrigger: { trigger: heading, start: 'top 78%', once: true },
       });
     }
 
     for (const picture of document.querySelectorAll('.roast-photo > picture, .experience-life > picture')) {
-      if (playedSections.has(picture)) continue;
+      if (played.has(picture)) continue;
       gsap.fromTo(picture, { scale: 1.055 }, {
         scale: 1, duration: .9, ease: 'power2.out', immediateRender: false, clearProps: 'transform',
-        onStart: () => { playedSections.add(picture); },
+        onStart: () => { played.add(picture); },
         scrollTrigger: { trigger: picture, start: 'top 85%', once: true },
       });
     }

@@ -72,7 +72,7 @@ npx wrangler deploy --env production
 
 Refactor mengadaptasi Lenis dan GSAP Ticker dari Veyra Studio. Di desktop dengan pointer halus, Lenis memakai `lerp: 0.08`, `smoothWheel: true`, dan `syncTouch: false`. Ticker menjalankan Lenis saat scroll sedang dianimasikan dan ScrollTrigger mengikuti pembaruan Lenis. Anchor desktop memakai durasi 1,1 detik, membaca offset sticky header dari CSS, mengatur fokus, serta mempertahankan hash dan Back/Forward. Touch, keyboard scroll, dan jalur tanpa JavaScript memakai perilaku browser. Reduced motion mematikan pengayaan scroll dan motion.
 
-Hero full-bleed memakai masked headline reveal 1,2 detik dan zoom-out seragam 1,1→1 selama 3,1 detik. Parallax desktop bergerak pada lapisan picture di dalam frame. Navbar beralih ke espresso solid setelah 32 px. Seluruh konten hero tersedia sejak render awal. Judul pascahero dan foto Roastery serta Coffee Bar mendapat transisi pendek pada desktop dan mobile. Lenis aktif mulai 768 px pada perangkat dengan pointer halus. [Commit referensi Veyra Studio](https://github.com/MihardyArdy/veyra-studio/tree/e14298e2a3b3013c9f654b5566cff9792b39780d).
+Hero full-bleed memakai reveal CSS per baris selama 1,12 detik dan zoom-out 1,1→1 selama 3,1 detik. CSS menjalankan intro tanpa menunggu modul GSAP. Parallax desktop bergerak pada lapisan picture di dalam frame. Navbar beralih ke espresso solid setelah 32 px. Pascahero, GSAP ScrollTrigger menjalankan reveal judul Filosofi dan Pilihan Kopi serta transisi foto Roastery dan Coffee Bar. Lenis aktif mulai 768 px pada perangkat dengan pointer halus. [Commit referensi Veyra Studio](https://github.com/MihardyArdy/veyra-studio/tree/e14298e2a3b3013c9f654b5566cff9792b39780d).
 
 ## Verifikasi
 

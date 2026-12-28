@@ -43,7 +43,7 @@ Use case: photorealistic-natural. Generate a landscape 3:2 documentary editorial
 
 </details>
 
-Motion pascahero berfokus pada zoom kecil pouch pada desktop dan respons kontrol. Konten tersedia pada posisi akhir sejak HTML dimuat. Interaksi Ritual tetap dapat digunakan dengan touch, keyboard, reduced motion, dan tanpa JavaScript.
+Intro hero memakai animasi CSS. Dua baris judul tampil bergantian, lalu subheadline dan CTA menyusul. ScrollTrigger menampilkan reveal bertopeng pada judul Filosofi dan Pilihan Kopi, serta gerak foto pada Roastery dan Coffee Bar. Konten pascahero tersedia sejak HTML dimuat. Saat reduced motion aktif, seluruh teks langsung tampil di posisi akhir. Ritual dapat digunakan dengan touch, keyboard, dan tanpa JavaScript.
 
 Pertahankan identitas SVG, design tokens dan struktur semantik. Optimalkan turunan foto di luar direktori master. Verifikasi crop, kontras, viewport, interaksi progresif, dan build lokal. Publikasi memerlukan instruksi tersendiri.
 

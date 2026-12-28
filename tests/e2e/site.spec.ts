@@ -138,6 +138,8 @@ test('all permitted surfaces and public paths stay independent of motion failure
   });
   await page.goto('/');
   await expect.poll(() => failed.length).toBeGreaterThan(0);
+  await expect(page.locator('[data-hero-line]').first()).toHaveCSS('animation-name', 'hero-line-in');
+  await expect(page.locator('[data-hero-line]').last()).toHaveCSS('animation-delay', '0.215s');
   await page.getByRole('button', { name: 'Buka menu' }).click();
   await page.getByRole('dialog').getByRole('link', { name: 'Kontak' }).click();
   await expect(page).toHaveURL(/#pesan$/);
@@ -166,7 +168,7 @@ test('motion enhances visible layout and cleans up on a reduced-motion change', 
     const transform = new DOMMatrixReadOnly(getComputedStyle(img).transform);
     return transform.a > 1 && Math.abs(transform.a - transform.d) < .001;
   })).toBe(true);
-  await expect(page.locator('[data-hero-line]').first()).not.toHaveCSS('transform', 'none');
+  await expect(page.locator('[data-hero-line]').first()).toHaveCSS('animation-name', 'hero-line-in');
   await expect(page.locator('h1')).toHaveCSS('opacity', '1');
   await page.evaluate(() => window.scrollTo({ top: 200, behavior: 'instant' }));
   await expect(header).not.toHaveAttribute('data-hero-top');
@@ -182,7 +184,7 @@ test('motion enhances visible layout and cleans up on a reduced-motion change', 
   await expect(page.locator('.hero-photo img')).toHaveCSS('transform', 'none');
   await expect(page.locator('.hero-photo > picture')).toHaveCSS('transform', 'none');
   await expect(page.locator('[data-hero-line]').first()).toHaveCSS('transform', 'none');
-  await expect(page.locator('#philosophy-title')).toHaveCSS('transform', 'none');
+  await expect(page.locator('#philosophy-title > span')).toHaveCSS('transform', 'none');
   await expect(page.locator('#philosophy-title')).toHaveCSS('opacity', '1');
   expect(faults).toEqual([]);
 });

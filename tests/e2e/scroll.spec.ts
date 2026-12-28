@@ -68,13 +68,13 @@ test('native mobile gestures, anchor menu and reduced motion', async ({ browser,
     expect(requests.some((url) => /smooth-scroll\.[\w-]+\.js$/.test(url))).toBe(false);
     await expect.poll(() => requests.some((url) => /\/motion\.[\w-]+\.js$/.test(url))).toBe(true);
     await page.getByRole('button', { name: 'Buka menu' }).tap();
-    await page.getByRole('dialog').getByRole('link', { name: 'Pengalaman' }).tap();
-    await expect(page).toHaveURL(/#ruang$/);
-    await expect(page.locator('#ruang')).toBeFocused();
-    await expect(page.locator('#experience-title')).not.toHaveCSS('transform', 'none');
-    await expect.poll(async () => Math.abs(await offset(page, '#ruang') - 12)).toBeLessThanOrEqual(1);
+    await page.getByRole('dialog').getByRole('link', { name: 'Kopi' }).tap();
+    await expect(page).toHaveURL(/#kopi$/);
+    await expect(page.locator('#kopi')).toBeFocused();
+    await expect(page.locator('#coffee-title > span')).not.toHaveCSS('transform', 'none');
+    await expect.poll(async () => Math.abs(await offset(page, '#kopi') - 12)).toBeLessThanOrEqual(1);
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await expect(page.locator('#experience-title')).toHaveCSS('transform', 'none');
+    await expect(page.locator('#coffee-title > span')).toHaveCSS('transform', 'none');
     await expect(page.locator('html')).toHaveCSS('scroll-behavior', 'auto');
   } finally {
     await context.close();

@@ -8,7 +8,7 @@ import ResponsiveImage from './ResponsiveImage.astro';
 <section id="kopi" class="section coffee" aria-labelledby="coffee-title" tabindex="-1">
   <div class="shell">
     <div class="coffee-intro">
-      <h2 id="coffee-title">{coffee.title}</h2>
+      <h2 id="coffee-title" class="section-title-mask"><span>{coffee.title}</span></h2>
       <p class="lead">{coffee.intro}</p>
       <p class="disclosure">{site.contact ? coffee.orderDisclosure : coffee.disclosure}</p>
       <CallToAction label={coffee.cta} href="#ritual" variant="text" />
