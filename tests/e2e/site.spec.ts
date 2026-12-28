@@ -190,14 +190,15 @@ test('motion enhances visible layout and cleans up on a reduced-motion change', 
 test('isolated configured contact output provides a default and safe contextual links', async ({ page, request }) => {
   const origin = 'http://127.0.0.1:4179';
   const contact = '12025550142'; // NANP reserved fictional test fixture; never navigated or published.
-  const general = 'Halo Nareva Coffee, saya ingin bertanya tentang pilihan kopi.';
+  const general = 'Halo Nareva Coffee, saya ingin bertanya atau mengajukan pesanan. Pilihan kopi: … Jumlah: …';
   const beans = 'Halo Nareva Coffee, saya ingin bertanya tentang pilihan biji kopi untuk seduhan di rumah.';
   const wa = (message: string) => `https://wa.me/${contact}?text=${encodeURIComponent(message)}`;
   await page.route('https://wa.me/**', (route) => route.abort());
   await page.goto(origin);
   await expect(page.getByRole('link', { name: 'WhatsApp' }).first()).toHaveAttribute('href', wa(general));
   await expect(page.locator('#beranda').getByRole('link', { name: hero.contact })).toHaveAttribute('href', wa(general));
-  const final = page.locator('#pesan').getByRole('link', { name: 'Tanya & pesan via WhatsApp' });
+  const final = page.locator('#pesan').getByRole('link', { name: 'Ajukan pesanan via WhatsApp' });
+  await expect(page.getByText(closing.orderNote)).toBeVisible();
   await expect(final).toHaveAttribute('href', wa(general));
   await page.getByRole('link', { name: 'Tanya biji kopi' }).click();
   await expect(page).toHaveURL(/#pesan$/);

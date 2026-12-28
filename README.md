@@ -63,6 +63,7 @@ Target production yang disetujui adalah [nareva.alurnova.biz.id](https://nareva.
 $env:NAREVA_SITE_MODE = 'production'
 $env:NAREVA_PRODUCTION_URL = 'https://nareva.alurnova.biz.id'
 $env:NAREVA_INDEXING_APPROVED = 'true'
+$env:NAREVA_WHATSAPP = Read-Host 'Nomor WhatsApp resmi dalam format internasional tanpa tanda +'
 npm run build -- --outDir dist-production
 npx wrangler deploy --env production
 ```
@@ -71,7 +72,7 @@ npx wrangler deploy --env production
 
 Refactor mengadaptasi Lenis dan GSAP Ticker dari Veyra Studio. Di desktop dengan pointer halus, Lenis memakai `lerp: 0.08`, `smoothWheel: true`, dan `syncTouch: false`. Ticker menjalankan Lenis saat scroll sedang dianimasikan dan ScrollTrigger mengikuti pembaruan Lenis. Anchor desktop memakai durasi 1,1 detik, membaca offset sticky header dari CSS, mengatur fokus, serta mempertahankan hash dan Back/Forward. Touch, keyboard scroll, dan jalur tanpa JavaScript memakai perilaku browser. Reduced motion mematikan pengayaan scroll dan motion.
 
-Hero full-bleed memakai masked headline reveal 1,2 detik dan zoom-out seragam 1,1→1 selama 3,1 detik. Parallax desktop bergerak pada lapisan picture di dalam frame. Navbar beralih ke espresso solid setelah 32 px. Seluruh konten hero tersedia sejak render awal. Pascahero memakai zoom kecil pada pouch di desktop, layout Coffee Bar berbasis grid, dan pemilih Ritual berbasis disclosure HTML native. [Commit referensi Veyra Studio](https://github.com/MihardyArdy/veyra-studio/tree/e14298e2a3b3013c9f654b5566cff9792b39780d).
+Hero full-bleed memakai masked headline reveal 1,2 detik dan zoom-out seragam 1,1→1 selama 3,1 detik. Parallax desktop bergerak pada lapisan picture di dalam frame. Navbar beralih ke espresso solid setelah 32 px. Seluruh konten hero tersedia sejak render awal. Judul pascahero dan foto Roastery serta Coffee Bar mendapat transisi pendek pada desktop dan mobile. Lenis aktif mulai 768 px pada perangkat dengan pointer halus. [Commit referensi Veyra Studio](https://github.com/MihardyArdy/veyra-studio/tree/e14298e2a3b3013c9f654b5566cff9792b39780d).
 
 ## Verifikasi
 

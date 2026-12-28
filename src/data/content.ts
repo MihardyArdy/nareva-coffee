@@ -7,7 +7,7 @@ interface Product {
   imageKey: ImageKey;
 }
 
-export const contactLabel = 'Tanya & pesan via WhatsApp';
+export const contactLabel = 'Ajukan pesanan via WhatsApp';
 
 export const hero = {
   titleLines: ['Kopi, untuk', 'jeda yang berarti.'],
@@ -46,6 +46,7 @@ export const coffee = {
     },
   ] satisfies Product[],
   disclosure: 'Kategori dan sajian merupakan ilustrasi konsep, bukan menu aktif.',
+  orderDisclosure: 'Pilihan di bawah adalah contoh sajian. Tanyakan ketersediaannya lewat WhatsApp.',
   cta: 'Bantu saya memilih',
 };
 
@@ -78,6 +79,7 @@ export const closing = {
   title: 'Tentang konsep Nareva.',
   body: 'Nareva membayangkan specialty coffee roastery dan coffee bar lewat tiga cara menikmati kopi.',
   inactiveMessage: 'Pemesanan dan kontak WhatsApp belum tersedia.',
+  orderNote: 'Kirim pilihan kopi dan jumlahnya lewat WhatsApp. Ketersediaan dan harga dikonfirmasi di chat sebelum pesanan disepakati.',
   explore: 'Kembali ke pilihan kopi',
   disclosure: 'Nareva Coffee adalah konsep brand fiktif.',
 };

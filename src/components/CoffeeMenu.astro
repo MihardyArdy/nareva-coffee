@@ -1,6 +1,7 @@
 ---
 import { coffee } from '../data/content';
 import { imageSizes } from '../data/images';
+import { site } from '../data/site';
 import CallToAction from './CallToAction.astro';
 import ResponsiveImage from './ResponsiveImage.astro';
 ---
@@ -9,7 +10,7 @@ import ResponsiveImage from './ResponsiveImage.astro';
     <div class="coffee-intro">
       <h2 id="coffee-title">{coffee.title}</h2>
       <p class="lead">{coffee.intro}</p>
-      <p class="disclosure">{coffee.disclosure}</p>
+      <p class="disclosure">{site.contact ? coffee.orderDisclosure : coffee.disclosure}</p>
       <CallToAction label={coffee.cta} href="#ritual" variant="text" />
     </div>
     <div class="editorial-grid coffee-gallery">

@@ -5,8 +5,7 @@ const network = (navigator as Navigator & {
 let started = false;
 
 function loadMotion() {
-  if (started || preference.matches || network?.saveData || network?.effectiveType?.includes('2g') ||
-      (navigator.hardwareConcurrency > 0 && navigator.hardwareConcurrency <= 2)) return;
+  if (started || preference.matches || network?.saveData || network?.effectiveType?.includes('2g')) return;
 
   started = true;
   void import('./motion').then(({ initMotion }) => initMotion()).catch(() => {

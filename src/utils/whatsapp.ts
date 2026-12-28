@@ -1,5 +1,5 @@
 const messages = {
-  general: 'Halo Nareva Coffee, saya ingin bertanya tentang pilihan kopi.',
+  general: 'Halo Nareva Coffee, saya ingin bertanya atau mengajukan pesanan. Pilihan kopi: … Jumlah: …',
   beans: 'Halo Nareva Coffee, saya ingin bertanya tentang pilihan biji kopi untuk seduhan di rumah.',
 } as const;
 

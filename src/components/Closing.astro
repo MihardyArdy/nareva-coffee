@@ -12,7 +12,10 @@ import CallToAction from './CallToAction.astro';
     </div>
     <div class="closing-actions">
       {site.contact ? (
-        <CallToAction label={contactLabel} href={site.contact.general} closingLinks={site.contact} />
+        <>
+          <p class="contact-status">{closing.orderNote}</p>
+          <CallToAction label={contactLabel} href={site.contact.general} closingLinks={site.contact} />
+        </>
       ) : (
         <p class="contact-status">{closing.inactiveMessage}</p>
       )}

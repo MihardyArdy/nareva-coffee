@@ -1,18 +1,19 @@
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-const desktopPointer = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
+const desktopPointer = '(min-width: 768px) and (hover: hover) and (pointer: fine)';
+const desktopParallax = '(min-width: 1024px) and (hover: hover) and (pointer: fine)';
 const normalMotion = '(prefers-reduced-motion: no-preference)';
 
 export function initMotion() {
   gsap.registerPlugin(ScrollTrigger);
   const media = gsap.matchMedia();
   let heroPlayed = false;
-  let pouchPlayed = false;
+  const playedSections = new WeakSet<Element>();
 
   media.add({
     normal: normalMotion,
-    parallax: desktopPointer,
+    parallax: desktopParallax,
   }, ({ conditions }) => {
     if (!conditions?.normal) return;
 
@@ -37,23 +38,32 @@ export function initMotion() {
         }, .48);
     }
 
+    for (const section of document.querySelectorAll('main > section:not(#beranda)')) {
+      const heading = section.querySelector('h2');
+      if (!heading || playedSections.has(section)) continue;
+      gsap.fromTo(heading, { y: 18, opacity: .72 }, {
+        y: 0, opacity: 1, duration: .68, ease: 'power3.out', immediateRender: false,
+        clearProps: 'transform,opacity',
+        onStart: () => { playedSections.add(section); },
+        scrollTrigger: { trigger: heading, start: 'top 88%', once: true },
+      });
+    }
+
+    for (const picture of document.querySelectorAll('.roast-photo > picture, .experience-life > picture')) {
+      if (playedSections.has(picture)) continue;
+      gsap.fromTo(picture, { scale: 1.055 }, {
+        scale: 1, duration: .9, ease: 'power2.out', immediateRender: false, clearProps: 'transform',
+        onStart: () => { playedSections.add(picture); },
+        scrollTrigger: { trigger: picture, start: 'top 85%', once: true },
+      });
+    }
+
     if (conditions.parallax) {
       gsap.fromTo('.hero-photo > picture', { yPercent: 0 }, {
         yPercent: 3.2,
         ease: 'none',
         scrollTrigger: { trigger: '#beranda', start: 'top top', end: 'bottom top', scrub: true },
       });
-      if (!pouchPlayed) {
-        gsap.fromTo('.roast-photo > picture', { scale: 1.025 }, {
-          scale: 1,
-          duration: .56,
-          ease: 'power2.out',
-          immediateRender: false,
-          clearProps: 'transform',
-          onStart: () => { pouchPlayed = true; },
-          scrollTrigger: { trigger: '.roast-photo', start: 'top 85%', once: true },
-        });
-      }
     }
   });
 
