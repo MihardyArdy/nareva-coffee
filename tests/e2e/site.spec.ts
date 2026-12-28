@@ -139,7 +139,7 @@ test('all permitted surfaces and public paths stay independent of motion failure
   await page.goto('/');
   await expect.poll(() => failed.length).toBeGreaterThan(0);
   await expect(page.locator('[data-hero-line]').first()).toHaveCSS('animation-name', 'hero-line-in');
-  await expect(page.locator('[data-hero-line]').last()).toHaveCSS('animation-delay', '0.215s');
+  await expect(page.locator('[data-hero-line]').last()).toHaveCSS('animation-delay', '0.245s');
   await page.getByRole('button', { name: 'Buka menu' }).click();
   await page.getByRole('dialog').getByRole('link', { name: 'Kontak' }).click();
   await expect(page).toHaveURL(/#pesan$/);

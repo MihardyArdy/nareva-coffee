@@ -4,6 +4,24 @@ const network = (navigator as Navigator & {
 }).connection;
 let started = false;
 
+if (!preference.matches && typeof PerformanceObserver !== 'undefined' &&
+    PerformanceObserver.supportedEntryTypes?.includes('paint')) {
+  const paintObserver = new PerformanceObserver((entries, observer) => {
+    const firstPaint = entries.getEntriesByName('first-contentful-paint')[0];
+    if (!firstPaint) return;
+    observer.disconnect();
+
+    const hero = document.getElementById('beranda');
+    const line = hero?.querySelector('[data-hero-line]');
+    const intro = line?.getAnimations()[0];
+    const startedAt = intro?.startTime;
+    if (typeof startedAt === 'number' && firstPaint.startTime - startedAt > 230) {
+      hero?.setAttribute('data-skip-text-intro', '');
+    }
+  });
+  paintObserver.observe({ type: 'paint', buffered: true });
+}
+
 function loadMotion() {
   if (started || preference.matches || network?.saveData || network?.effectiveType?.includes('2g')) return;
 
