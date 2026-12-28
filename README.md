@@ -43,6 +43,8 @@ Sumber gambar ditelusuri melalui [manifest](src/data/image-manifest.json), yang 
 
 Wordmark path, lockup, monogram dan favicon ada di [public/brand](public/brand/). Font Latin [Bodoni Moda](https://github.com/google/fonts/tree/main/ofl/bodonimoda) dan [Manrope](https://github.com/google/fonts/tree/main/ofl/manrope) dilayani sendiri dengan salinan lisensi SIL OFL. WOFF2 berasal dari distribusi resmi Google Fonts.
 
+Hero memakai subset WOFF2 dari kedua font yang sama. Subset ditempelkan di stylesheet hero agar tipografi critical tersedia saat stylesheet pertama diterapkan. Master font dan lisensinya ada di `public/fonts/`. Jika copy hero berubah, regenerasikan subset untuk semua karakter yang tampil, termasuk versi huruf kapital descriptor. Subset dibuat dengan FontTools dan mencakup dua baris headline, descriptor, subheadline, kedua CTA, serta keterangan demo.
+
 ## Kontak demonstrasi
 
 Di mode demo, “Kontak” di header dan “Tanya & pesan” di hero menuju status kontak di `#pesan`. Setelah nomor resmi disetujui, salin `.env.example` ke `.env`, isi `NAREVA_WHATSAPP` dengan 8–15 digit internasional yang diawali digit bukan nol, lalu jalankan ulang build. Nomor valid akan tampil sebagai bagian dari URL `wa.me` pada hasil build. Pengunjung yang memilih biji kopi mendapatkan pesan awal sesuai konteks ketika JavaScript aktif.

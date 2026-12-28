@@ -12,6 +12,36 @@ async function loadPhotos(page: Page) {
   }
 }
 
+test('hero type stays stable while the general fonts are still loading', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  let releaseFonts!: () => void;
+  const holdFonts = new Promise<void>((resolve) => { releaseFonts = resolve; });
+  await page.route(/\/fonts\/(bodoni-moda|manrope)-latin\.woff2$/, async (route) => {
+    await holdFonts;
+    await route.continue();
+  });
+  const measureText = () => page.locator('[data-hero-line], [data-hero-lead]').evaluateAll((elements) =>
+    elements.map((element) => {
+      const range = document.createRange();
+      range.selectNodeContents(element);
+      const { x, y, width, height } = range.getBoundingClientRect();
+      return { x, y, width, height };
+    }));
+  try {
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    await expect.poll(() => page.evaluate(() => [...document.fonts]
+      .filter((face) => face.family.startsWith('Nareva Hero') && face.status === 'loaded')
+      .map((face) => face.family).sort())).toEqual(['Nareva Hero Display', 'Nareva Hero Sans']);
+    const initialLayout = await measureText();
+    releaseFonts();
+    await page.evaluate(() => document.fonts.ready);
+    expect(await measureText()).toEqual(initialLayout);
+  } finally {
+    releaseFonts();
+  }
+});
+
 test('static structure, approved content, image markup, offline anchors and metadata', async ({ page, request }) => {
   const response = await page.goto('/');
   expect(response?.status()).toBe(200);
@@ -139,7 +169,7 @@ test('all permitted surfaces and public paths stay independent of motion failure
   await page.goto('/');
   await expect.poll(() => failed.length).toBeGreaterThan(0);
   await expect(page.locator('[data-hero-line]').first()).toHaveCSS('animation-name', 'hero-line-in');
-  await expect(page.locator('[data-hero-line]').last()).toHaveCSS('animation-delay', '0.245s');
+  await expect(page.locator('[data-hero-line]').last()).toHaveCSS('animation-delay', '0.18s');
   await page.getByRole('button', { name: 'Buka menu' }).click();
   await page.getByRole('dialog').getByRole('link', { name: 'Kontak' }).click();
   await expect(page).toHaveURL(/#pesan$/);

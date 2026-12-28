@@ -3,6 +3,20 @@
 @source "../pages";
 
 @font-face {
+  font-family: "Nareva Hero Display";
+  src: url("../assets/fonts/nareva-hero-display.woff2?inline") format("woff2");
+  font-weight: 500;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Nareva Hero Sans";
+  src: url("../assets/fonts/nareva-hero-sans.woff2?inline") format("woff2");
+  font-weight: 400 700;
+  font-display: block;
+}
+
+@font-face {
   font-family: "Bodoni Moda";
   src: url("/fonts/bodoni-moda-latin.woff2") format("woff2");
   font-weight: 500;
@@ -482,6 +496,7 @@ p { max-inline-size: 60ch; }
   z-index: 1;
   inline-size: min(1120px, calc(100% - var(--margin) * 2));
   min-inline-size: 0;
+  font-family: "Nareva Hero Sans", var(--body);
   text-align: center;
 }
 
@@ -489,6 +504,7 @@ p { max-inline-size: 60ch; }
 
 .hero-copy h1 {
   margin-block-start: 16px;
+  font-family: "Nareva Hero Display", var(--display);
   font-size: clamp(40px, 10.5vw, 48px);
   line-height: 1;
   letter-spacing: -.045em;
@@ -561,12 +577,12 @@ p { max-inline-size: 60ch; }
 
 @media (prefers-reduced-motion: no-preference) {
   .hero:not([data-skip-text-intro]) .hero-line > span {
-    animation: hero-line-in .86s cubic-bezier(.38, .15, .28, 1) .10s backwards;
+    animation: hero-line-in .86s cubic-bezier(.38, .15, .28, 1) .035s backwards;
   }
-  .hero:not([data-skip-text-intro]) .hero-line + .hero-line > span { animation-delay: .245s; }
-  .hero:not([data-skip-text-intro]) .lead { animation: hero-support-in .62s var(--ease) .38s backwards; }
-  .hero:not([data-skip-text-intro]) .hero-actions .cta { animation: hero-support-in .56s var(--ease) .54s backwards; }
-  .hero:not([data-skip-text-intro]) .hero-actions .cta + .cta { animation-delay: .62s; }
+  .hero:not([data-skip-text-intro]) .hero-line + .hero-line > span { animation-delay: .18s; }
+  .hero:not([data-skip-text-intro]) .lead { animation: hero-support-in .62s var(--ease) .315s backwards; }
+  .hero:not([data-skip-text-intro]) .hero-actions .cta { animation: hero-support-in .56s var(--ease) .475s backwards; }
+  .hero:not([data-skip-text-intro]) .hero-actions .cta + .cta { animation-delay: .555s; }
   .hero:not([data-skip-text-intro]) .hero-actions:focus-within .cta { animation: none; }
   .hero-photo img { animation: hero-photo-in 3.1s var(--ease); }
 }
